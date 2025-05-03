@@ -1,0 +1,10 @@
+* https://www.spriters-resource.com/fullview/95016/
+* https://www.spriters-resource.com/fullview/190494/
+* https://www.spriters-resource.com/saturn/simcity2000/sheet/190494/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95010/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95014/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95015/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95015/
+* https://www.spriters-resource.com/fullview/95011/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95012/
+* https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95013/
