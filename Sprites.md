@@ -24,3 +24,5 @@ https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95012/
 
 https://www.spriters-resource.com/ms_dos/simcity2000/sheet/95013/
 ![](https://www.spriters-resource.com/resources/sheets/92/95013.png?updated=1503350984)
+
+https://maxis-ville.kloppenborg.net/sc2000/disasters.html
